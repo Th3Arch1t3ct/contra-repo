@@ -1,24 +1,24 @@
-Architectures: iphoneos-arm64
+Architectures: iphoneos-arm iphoneos-arm64
 Codename: ios
 Components: main
-Date: Fri, 25 Dec 2026 02:11:59 +0000
+Date: Fri, 25 Dec 2026 02:36:13 +0000
 Description: GR's packages
 Label: Th3 Arch1t3ct
 Origin: Th3 Arch1t3ct
 Suite: stable
 MD5Sum:
- daa419cc2053c28ee1126803a790b8a8              815 Packages
- b7aa8f578e11e7928c63aca695dbebcf              596 Packages.bz2
- 3d57fd494a84403481439326731086a6              550 Packages.gz
+ d6f3816799901221331803b41118e1ff             1599 Packages
+ cc1c8c2f88395fa73438cb22277dbbfb              934 Packages.bz2
+ 6073e87732892aef6acfb26e72d25a72              835 Packages.gz
 SHA1:
- f61c568ec3877c417e204a96f27e22de9bc071ba              815 Packages
- 278302a2504840320e18b9cf3c26175415e821f0              596 Packages.bz2
- 29aa5f017b80b233dee4a00f3fe9145e3646d4a7              550 Packages.gz
+ 8e246ef2c302f01ab92e2157b6c7f2a5c058e99b             1599 Packages
+ 224661ff01528bc0fc1ce6bbdaeec18246579dcf              934 Packages.bz2
+ 25d11ba0e6cb787a1783343e132395032380599d              835 Packages.gz
 SHA256:
- 3fc94271d2ecbb3420f1a34878c356accf26992c04b89aadbc452d55baafce7d              815 Packages
- 094183fe1ce7f0bb4e0433a2b7c56d6508c46a727d97a9ec1cc434888677aeb7              596 Packages.bz2
- c33a20336fb663649bcfeddd1a9f8e6b0150aa8ab766c44461de908fa68576e4              550 Packages.gz
+ 7e6fc2365315236abf5194cc95a92d43491beb7618a14616984ba3368b99f565             1599 Packages
+ 13f58d4c97c43ac5c35fa7ea61b1d8002442d5ddf947550819e8d889bff9ae07              934 Packages.bz2
+ 9f84d220d62fc8ab7af8691f2a6112df3c5883e329ea4c96594d8c923ef2f238              835 Packages.gz
 SHA512:
- 4f3704875464f0cd0b31e142d8a0855562255a5bd3deb919c1214fcc1bdae2b2497b4134df2a160d59c31e4674a1c9a245bc094e4d301d89f7129c6b6c49c165              815 Packages
- 559d8944dda43b5ea39c719ad1866516d89209fcf32ffc95cf6e219f1a0fc9e46f3bdccf4d3adc1c2ef26e5ff2c6f31661f9c7fe2e84957741ca5d8e9168f463              596 Packages.bz2
- 05d9ab6e8651ea83415ece819397f80c20b910cfaebd07071dcc796cc30ae510f90a4a84b2db1956d0d7b2764f057d10b5605f3f7dc14e366418eeaa68bd11b9              550 Packages.gz
+ 2f6d72bb42feaa8ef2686c99e72d6609510a0165651680e35081fe3c6b5d320eb43196fd83c7b09b10c49da995da63a6c0ac6928864f65728db5731d2b3513e4             1599 Packages
+ b0cf11193c9bfe831082cfdefa47e631df4392cad6aae8657a9c52cb06535080eae772d700af193bd8e4c6ecc8a1126ecf24f66f7d01cf4944375cfa333da93b              934 Packages.bz2
+ 5203ae4076c98a684e6356f5b343fb0a03ddc0d4b4a3644fa2436b80bd9271aaead2710e708eae29600560e8fb4ff43cf8aa0943c1644b3e4ebfb4ca43466d79              835 Packages.gz

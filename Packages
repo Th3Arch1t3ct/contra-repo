@@ -1,19 +1,37 @@
 Package: com.th3arch1t3ct.contra
+Architecture: iphoneos-arm
+Version: 0.9.0
+Section: Applications
+Maintainer: GR
+Installed-Size: 332
+Depends: uikittools, firmware (>= 12.2), cy+model.ipad, cy+cpu.arm64
+Filename: debs/com.th3arch1t3ct.contra_0.9.0_iphoneos-arm.deb
+Size: 111636
+MD5sum: 7c848c4c344cc9d303fe9cc7b35b503e
+SHA1: 64077e7aabbb31b3d8d1b6b8c71a89a867c5e2a9
+SHA256: 5770574666e8d9c232b2f5011ea2d6f2591d0411717983dd40c34a6410d3cd31
+SHA512: 2e900b4fb8b45671d5565051a05677dfd917c158d935287199c4ec5a7fdf6291662cbb6d03df85fae3643c2ab87d8dfcf1acc6ceef21f74d26eb77f70c38cfbe
+Description: Use a rootful iPad as a synchronized Contra display with sound and volume controlled from an iPhone.
+Name: Contra
+Author: GR
+Icon: https://th3arch1t3ct.github.io/contra-repo/icon.png
+
+Package: com.th3arch1t3ct.contra
 Architecture: iphoneos-arm64
-Version: 0.8.0
+Version: 0.9.0
 Section: Applications
 Maintainer: GR
 Installed-Size: 728
 Depends: uikittools, firmware (>= 16.0)
 Conflicts: com.th3arch1t3ct.riot
 Replaces: com.th3arch1t3ct.riot
-Filename: debs/com.th3arch1t3ct.contra_0.8.0_iphoneos-arm64.deb
-Size: 239346
-MD5sum: 4c010e33c1dfe076ea8d8662e9fea090
-SHA1: eff536bc6063cc2a34f49058440d42b16996a632
-SHA256: b40b4a5c525f03f441f62d02068542b8f25f78611d652d9dcb1b137d81cc1d8d
-SHA512: 5a143c9716b738250a39314d91a385eadb440767c81c9cfc516ff73b5af6d2352cef47b78ee92cd96035f616ab246577f505ba265b1df106d777ddcda9bbd278
-Description: Turn several iPhones into one video wall: split a video across them in sync, or give each group its own.
+Filename: debs/com.th3arch1t3ct.contra_0.9.0_iphoneos-arm64.deb
+Size: 239286
+MD5sum: 91c8b51fd359e188f2bcde4b2d616882
+SHA1: 8f8662fded64e6bb274a206c6025849c29c32465
+SHA256: 4f6c91dafad3c5f2d9aaefb4f88eed219325fcbceb098071d7b8fee4d3b0f280
+SHA512: 6e0bb2bbed9e9fdb420fc81065a780ab7f127fec6369e98dda1d4bcb11ce4d14e654119205daa9a6f182eb42074d24ad58dfd0163394f5f57c9d37d37ec6ec5e
+Description: Build a synchronized video wall, choose videos by group, and control sound for the whole wall or individual displays.
 Name: Contra
 Author: GR
 Icon: https://th3arch1t3ct.github.io/contra-repo/icon.png
