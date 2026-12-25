@@ -3,16 +3,16 @@ Architecture: iphoneos-arm64
 Version: 0.8.0
 Section: Applications
 Maintainer: GR
-Installed-Size: 564
+Installed-Size: 728
 Depends: uikittools, firmware (>= 16.0)
 Conflicts: com.th3arch1t3ct.riot
 Replaces: com.th3arch1t3ct.riot
 Filename: debs/com.th3arch1t3ct.contra_0.8.0_iphoneos-arm64.deb
-Size: 197866
-MD5sum: e660feb14fc943d91b48684354e9798a
-SHA1: b789a4a596371246f6e7cce4fbc8253b1d111f81
-SHA256: 07f2d1d9fb79145e6517daf56bf02231fc1c3a21a02b52ab9965ccaea1dd53bf
-SHA512: 2b710bc19b1cdbc56ae49670cfb1627d006eefe4d0cdc5169ec4117f4281141ff197e199655709f8e50ab6c20bc7f89f09604752cdce14a1ed2eb5bd3270d28c
+Size: 239346
+MD5sum: 4c010e33c1dfe076ea8d8662e9fea090
+SHA1: eff536bc6063cc2a34f49058440d42b16996a632
+SHA256: b40b4a5c525f03f441f62d02068542b8f25f78611d652d9dcb1b137d81cc1d8d
+SHA512: 5a143c9716b738250a39314d91a385eadb440767c81c9cfc516ff73b5af6d2352cef47b78ee92cd96035f616ab246577f505ba265b1df106d777ddcda9bbd278
 Description: Turn several iPhones into one video wall: split a video across them in sync, or give each group its own.
 Name: Contra
 Author: GR
