@@ -1,37 +1,37 @@
 Package: com.th3arch1t3ct.contra
 Architecture: iphoneos-arm
-Version: 0.9.0
+Version: 0.11.0
 Section: Applications
 Maintainer: GR
-Installed-Size: 332
+Installed-Size: 632
 Depends: uikittools, firmware (>= 12.2), cy+model.ipad, cy+cpu.arm64
-Filename: debs/com.th3arch1t3ct.contra_0.9.0_iphoneos-arm.deb
-Size: 111636
-MD5sum: 7c848c4c344cc9d303fe9cc7b35b503e
-SHA1: 64077e7aabbb31b3d8d1b6b8c71a89a867c5e2a9
-SHA256: 5770574666e8d9c232b2f5011ea2d6f2591d0411717983dd40c34a6410d3cd31
-SHA512: 2e900b4fb8b45671d5565051a05677dfd917c158d935287199c4ec5a7fdf6291662cbb6d03df85fae3643c2ab87d8dfcf1acc6ceef21f74d26eb77f70c38cfbe
-Description: Use a rootful iPad as a synchronized Contra display with sound and volume controlled from an iPhone.
+Filename: debs/com.th3arch1t3ct.contra_0.11.0_iphoneos-arm.deb
+Size: 162008
+MD5sum: 1827ad65cb087a82bd4e7a4e5a8119ab
+SHA1: d85ac5eff245b4cb45a944b5ad6c8921642766ea
+SHA256: b26e74f6d9fb5e6b107be309f6dd5d3eda665d5c91e4118acf06d03206424b29
+SHA512: e7c742d5dbbd0e63f9b3c42a5fe26163a8c77cf9d78206bc9601a30994a461a8a470bbeef47ff3cd9066d63831859bbcec69a47800c7e29c28d096884faa3129
+Description: Use a rootful iPad as a synchronized Contra display with sound, playback controls and automatic return from group clips.
 Name: Contra
 Author: GR
 Icon: https://th3arch1t3ct.github.io/contra-repo/icon.png
 
 Package: com.th3arch1t3ct.contra
 Architecture: iphoneos-arm64
-Version: 0.9.0
+Version: 0.11.0
 Section: Applications
 Maintainer: GR
-Installed-Size: 728
+Installed-Size: 1148
 Depends: uikittools, firmware (>= 16.0)
 Conflicts: com.th3arch1t3ct.riot
 Replaces: com.th3arch1t3ct.riot
-Filename: debs/com.th3arch1t3ct.contra_0.9.0_iphoneos-arm64.deb
-Size: 239286
-MD5sum: 91c8b51fd359e188f2bcde4b2d616882
-SHA1: 8f8662fded64e6bb274a206c6025849c29c32465
-SHA256: 4f6c91dafad3c5f2d9aaefb4f88eed219325fcbceb098071d7b8fee4d3b0f280
-SHA512: 6e0bb2bbed9e9fdb420fc81065a780ab7f127fec6369e98dda1d4bcb11ce4d14e654119205daa9a6f182eb42074d24ad58dfd0163394f5f57c9d37d37ec6ec5e
-Description: Build a synchronized video wall, choose videos by group, and control sound for the whole wall or individual displays.
+Filename: debs/com.th3arch1t3ct.contra_0.11.0_iphoneos-arm64.deb
+Size: 336420
+MD5sum: 996f6f0837855e6579b92ce605d0ed99
+SHA1: 54519d85b39cb1958f1bf7bd5af2f9beb13a18f9
+SHA256: 19461234346886f46d76d10ceec693e8b9b4dfb1948317b6b24c2bc608cea5ff
+SHA512: 2c9d532423b2ffb10e61ab5df4e4f9aa42b950189dce265a9ab63e4f3f2c9f2bb36150f4432a1203337b18a013815716293f91282b949d6be6419fb0c0383462
+Description: Build a synchronized video wall with Boot, playback controls, per-display sound and group clips that automatically rejoin the main video.
 Name: Contra
 Author: GR
 Icon: https://th3arch1t3ct.github.io/contra-repo/icon.png
