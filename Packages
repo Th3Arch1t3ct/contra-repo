@@ -1,16 +1,16 @@
 Package: com.th3arch1t3ct.contra
 Architecture: iphoneos-arm
-Version: 0.12.0
+Version: 0.12.1
 Section: Applications
 Maintainer: GR
 Installed-Size: 636
 Depends: uikittools, firmware (>= 12.2), cy+model.ipad, cy+cpu.arm64
-Filename: debs/com.th3arch1t3ct.contra_0.12.0_iphoneos-arm.deb
-Size: 163404
-MD5sum: db74f2fb255b21523fcd364812f32483
-SHA1: fc6c46103f63b249d3b69bc2af06bc65894394c1
-SHA256: e705c33a68b571369afe6498d3627d6534b3f5341f84db352adb443fed67374a
-SHA512: 476e7fcbdaabbe3b5dabcf6c22ba4326e360ee951e189c054cfab629f611994e04a657b9043d5f826b7c3fe7a5c4186242e56d41b9392abcebde507c160ba6f0
+Filename: debs/com.th3arch1t3ct.contra_0.12.1_iphoneos-arm.deb
+Size: 163322
+MD5sum: 402f56f631897c6f27f3f3468decc489
+SHA1: f2b5c2a297dc26a626aaf686e1fd3a5ddab36b84
+SHA256: 62c15e3593e0263b096fb08775440244587f89351495fc9260901d2d4be16852
+SHA512: cbe6dcba970978472270e3d6f0584fc03a65d3180b57a92aa0da7c4f6c2742bf0f308c138b5d4be2ac175b30ed8b343a64257c6df2e1f6f7d03a2c309c0ed85c
 Description: Use a rootful iPad as a synchronized Contra display with sound, playback controls and automatic return from group clips.
 Name: Contra
 Author: GR
@@ -18,19 +18,19 @@ Icon: https://th3arch1t3ct.github.io/contra-repo/icon.png
 
 Package: com.th3arch1t3ct.contra
 Architecture: iphoneos-arm64
-Version: 0.12.0
+Version: 0.12.1
 Section: Applications
 Maintainer: GR
 Installed-Size: 1168
 Depends: uikittools, firmware (>= 16.0)
 Conflicts: com.th3arch1t3ct.riot
 Replaces: com.th3arch1t3ct.riot
-Filename: debs/com.th3arch1t3ct.contra_0.12.0_iphoneos-arm64.deb
-Size: 341626
-MD5sum: ee190b441eca4a261c26c7fba44628b3
-SHA1: 82f475e9f00211160789c0a339b00f8e32780534
-SHA256: 953e1f4b5401727f7696ef64e56cc33e0a81bc7569309a32404315cae6f5f67f
-SHA512: 01402801bbfb8b04a1bbfc362c322c9925306872f958894f51783fe7544f53346456126aca16e5d54b18462841e4a2a9c5b29ae5f5a47595401a1c4df5fa2e37
+Filename: debs/com.th3arch1t3ct.contra_0.12.1_iphoneos-arm64.deb
+Size: 341292
+MD5sum: 4efe60062740d8480b1b2ae160a2777d
+SHA1: 8c107ed191de4a20f2e592c67ab117526875d52c
+SHA256: bf1f16f83cac152f74725e49d2e5027d193e77c4a8399edf84daf99e016091dc
+SHA512: 0d5ecb90fbaa156761281c1ba9af323d6a7ea66afab177075aec06b8ae86dfce8eaf5df09719fe97a747f78091f7cb73f4fc01464136fb4bc2eda68d55ff5a98
 Description: Build a synchronized video wall with Boot and Off, playback controls, per-display sound and group clips that automatically rejoin the main video.
 Name: Contra
 Author: GR
