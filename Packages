@@ -1,24 +1,4 @@
 Package: com.th3arch1t3ct.beehive
-Architecture: iphoneos-arm
-Version: 0.13.0
-Section: Applications
-Maintainer: GR
-Installed-Size: 852
-Depends: uikittools, firmware (>= 12.2), cy+model.ipad, cy+cpu.arm64
-Conflicts: com.th3arch1t3ct.contra
-Replaces: com.th3arch1t3ct.contra
-Filename: debs/com.th3arch1t3ct.beehive_0.13.0_iphoneos-arm.deb
-Size: 208570
-MD5sum: f57644eb03ba6efff61fae58a8c06152
-SHA1: ec51d4863c19a0e51dba8ea2c68473a64bfba389
-SHA256: 6fe8d160f781d1748ba1b4f14df95defc4bd993540ba30afbcc3d2d79b686512
-SHA512: 6c7baea99f1cb577a2610b2b4eaeae55893ba501072a112c4da154c22289a1840ac32e67dd60cacbea8a38c8f3981db9d2405851b1bdfa360c10a7dc993cda45
-Description: Use a rootful iPad as a synchronized display for The Bee Hive, with sound, playback controls and automatic return from group clips.
-Name: The Bee Hive
-Author: GR
-Icon: https://th3arch1t3ct.github.io/beehive-repo/icon.png
-
-Package: com.th3arch1t3ct.beehive
 Architecture: iphoneos-arm64
 Version: 0.13.0
 Section: Applications
@@ -28,11 +8,11 @@ Depends: uikittools, firmware (>= 16.0)
 Conflicts: com.th3arch1t3ct.contra, com.th3arch1t3ct.riot
 Replaces: com.th3arch1t3ct.contra, com.th3arch1t3ct.riot
 Filename: debs/com.th3arch1t3ct.beehive_0.13.0_iphoneos-arm64.deb
-Size: 405758
-MD5sum: 9d653e43f671c352cace7df3e2fafae0
-SHA1: d850dfc5a508a62fd335079fc4e03ac944e9272e
-SHA256: b4ff136b958adfab174b137d03cc0fecbf1560b44e8badfd8911ff2ca4da83bd
-SHA512: 1e9fc8a9317a828088a6012dff57de968fb8e1a45df2982c900a2e192d2d046433da3845ef6f7056b8eed5f0aeff669cea76d780881a7493f9b8d73452915058
+Size: 405780
+MD5sum: 594573e77f940218128e0d222c0bd560
+SHA1: 375c07f5f7bf0b56f4da11bb65b439d71ca4467d
+SHA256: ce4f09175c7ee5c17f8cd0f3883cf8fa508f641b10305e1171206f585b370578
+SHA512: fbe657c844ba4323cd345d735b8d16f08d9bd53571aaf465ea5eee5a0ef48b51e4b74bddb223603d94bc63e002a6998941f8f02effa0d1c437c0d9a479a9037e
 Description: Build a synchronized video wall with Boot and Off, playback controls, per-display sound and group clips that automatically rejoin the main video.
 Name: The Bee Hive
 Author: GR
