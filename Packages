@@ -1,38 +1,40 @@
-Package: com.th3arch1t3ct.contra
+Package: com.th3arch1t3ct.beehive
 Architecture: iphoneos-arm
-Version: 0.12.1
+Version: 0.13.0
 Section: Applications
 Maintainer: GR
-Installed-Size: 636
+Installed-Size: 852
 Depends: uikittools, firmware (>= 12.2), cy+model.ipad, cy+cpu.arm64
-Filename: debs/com.th3arch1t3ct.contra_0.12.1_iphoneos-arm.deb
-Size: 163322
-MD5sum: 402f56f631897c6f27f3f3468decc489
-SHA1: f2b5c2a297dc26a626aaf686e1fd3a5ddab36b84
-SHA256: 62c15e3593e0263b096fb08775440244587f89351495fc9260901d2d4be16852
-SHA512: cbe6dcba970978472270e3d6f0584fc03a65d3180b57a92aa0da7c4f6c2742bf0f308c138b5d4be2ac175b30ed8b343a64257c6df2e1f6f7d03a2c309c0ed85c
-Description: Use a rootful iPad as a synchronized Contra display with sound, playback controls and automatic return from group clips.
-Name: Contra
+Conflicts: com.th3arch1t3ct.contra
+Replaces: com.th3arch1t3ct.contra
+Filename: debs/com.th3arch1t3ct.beehive_0.13.0_iphoneos-arm.deb
+Size: 208570
+MD5sum: f57644eb03ba6efff61fae58a8c06152
+SHA1: ec51d4863c19a0e51dba8ea2c68473a64bfba389
+SHA256: 6fe8d160f781d1748ba1b4f14df95defc4bd993540ba30afbcc3d2d79b686512
+SHA512: 6c7baea99f1cb577a2610b2b4eaeae55893ba501072a112c4da154c22289a1840ac32e67dd60cacbea8a38c8f3981db9d2405851b1bdfa360c10a7dc993cda45
+Description: Use a rootful iPad as a synchronized display for The Bee Hive, with sound, playback controls and automatic return from group clips.
+Name: The Bee Hive
 Author: GR
-Icon: https://th3arch1t3ct.github.io/contra-repo/icon.png
+Icon: https://th3arch1t3ct.github.io/beehive-repo/icon.png
 
-Package: com.th3arch1t3ct.contra
+Package: com.th3arch1t3ct.beehive
 Architecture: iphoneos-arm64
-Version: 0.12.1
+Version: 0.13.0
 Section: Applications
 Maintainer: GR
-Installed-Size: 1168
+Installed-Size: 1448
 Depends: uikittools, firmware (>= 16.0)
-Conflicts: com.th3arch1t3ct.riot
-Replaces: com.th3arch1t3ct.riot
-Filename: debs/com.th3arch1t3ct.contra_0.12.1_iphoneos-arm64.deb
-Size: 341292
-MD5sum: 4efe60062740d8480b1b2ae160a2777d
-SHA1: 8c107ed191de4a20f2e592c67ab117526875d52c
-SHA256: bf1f16f83cac152f74725e49d2e5027d193e77c4a8399edf84daf99e016091dc
-SHA512: 0d5ecb90fbaa156761281c1ba9af323d6a7ea66afab177075aec06b8ae86dfce8eaf5df09719fe97a747f78091f7cb73f4fc01464136fb4bc2eda68d55ff5a98
+Conflicts: com.th3arch1t3ct.contra, com.th3arch1t3ct.riot
+Replaces: com.th3arch1t3ct.contra, com.th3arch1t3ct.riot
+Filename: debs/com.th3arch1t3ct.beehive_0.13.0_iphoneos-arm64.deb
+Size: 405758
+MD5sum: 9d653e43f671c352cace7df3e2fafae0
+SHA1: d850dfc5a508a62fd335079fc4e03ac944e9272e
+SHA256: b4ff136b958adfab174b137d03cc0fecbf1560b44e8badfd8911ff2ca4da83bd
+SHA512: 1e9fc8a9317a828088a6012dff57de968fb8e1a45df2982c900a2e192d2d046433da3845ef6f7056b8eed5f0aeff669cea76d780881a7493f9b8d73452915058
 Description: Build a synchronized video wall with Boot and Off, playback controls, per-display sound and group clips that automatically rejoin the main video.
-Name: Contra
+Name: The Bee Hive
 Author: GR
-Icon: https://th3arch1t3ct.github.io/contra-repo/icon.png
+Icon: https://th3arch1t3ct.github.io/beehive-repo/icon.png
 
